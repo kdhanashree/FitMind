@@ -15,8 +15,7 @@ FitMind consists of two major workflows:
 1. **Document Ingestion Pipeline:** Processes fitness knowledge PDFs, extracts text, splits it into smaller chunks, generates embeddings, and stores them in a Qdrant vector database.
 2. **User Query Processing:** Converts user questions into embeddings, retrieves semantically relevant chunks, prepares context, and passes it to an LLM for answer generation.
 
-![FitMind Technical Architecture](<img width="1346" height="554" alt="fitmind-diag" src="https://github.com/user-attachments/assets/c62499b1-7b78-4615-9df5-8a2539ddda7f" />
-)
+![FitMind Technical Architecture] (<img width="1346" height="554" alt="fitmind-diag" src="https://github.com/user-attachments/assets/c62499b1-7b78-4615-9df5-8a2539ddda7f" />)
 
 ---
 
